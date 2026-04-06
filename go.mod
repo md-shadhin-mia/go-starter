@@ -1,4 +1,4 @@
-module github.com/md-shadhin-mia/go-stater
+module github.com/md-shadhin-mia/go-games-ai
 
 go 1.22
 
